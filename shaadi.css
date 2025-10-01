@@ -1,0 +1,607 @@
+*
+{
+    margin: 0px;
+}
+.backimage
+{
+    width: 100%;
+    height: 700px;
+    background-image: url(./shaadi.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.backimage .nav
+{
+    width: 100%;
+    height: 84px;
+    /* background-color: aqua; */
+    display: flex;
+}
+.backimage .nav .logo
+{
+    margin: 25px 200px;
+    width: 15%;
+    height: 76px;
+    /* background-color: blue; */
+    
+}
+.backimage .nav .loggap
+{
+    margin-top: 40px;
+    width: 46%;
+    height: 34px;
+    /* background-color: black; */
+}
+.backimage .nav .help
+{
+    margin-top: 40px;
+    width: 54%;
+    height: 34px;
+    /* background-color: black; */
+}
+.backimage .nav .help select
+{
+    border: none;
+    background: transparent;
+    appearance: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 17px ;
+}
+.backimage .nav .help a
+{
+    color: white;
+    text-decoration: none;
+}
+.backimage .nav .help a:hover
+{
+    color: white;
+} 
+.backimage .nav .help a:active
+{
+    color: white;
+    text-decoration: none;
+}
+.backimage .nav .help ul
+{
+    margin-top: 10px;
+    margin-right: 40px;
+    list-style: none;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.backimage .msg
+{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    /* background-color: aquamarine; */
+    
+}
+.backimage .msg h3
+{
+    margin-bottom: 10px;
+    font-size: 33px;
+    font-family: 'Lato', 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+.backimage .msg h4
+{
+    margin-bottom: 10px;
+    font-size: 25px;
+    font-family: 'Lato', 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+.backimage .det
+{
+    background-color: rgba(0, 0, 0, 0.342);
+    margin-left: 120px;
+    width: 80%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+}
+.backimage .det #gender
+{
+    height: 40px;
+    width: 160px;
+}
+.backimage .det #fromage
+{
+    height: 40px;
+    width: 80px;
+}
+.backimage .det #toage
+{
+    height: 40px;
+    width: 80px;
+}
+.backimage .det #religion
+{
+    height: 40px;
+    width: 160px;
+}
+.backimage .det #language
+{
+    height: 40px;
+    width: 220px;
+}
+.backimage .det button
+{
+    height: 40px;
+    width: 160px;
+    background-color: rgb(106, 171, 245);
+    border-radius: 7px;
+}
+
+.mainbody 
+{
+    width: 100%;
+    height: 750px;
+    background-color: rgb(240, 234, 234);
+    padding-top: 5px;    
+}
+.mainbody .container1
+{
+    width: 70%;
+    height: 180px;
+    margin-left: 200px;
+    margin-top: 100px;
+    background-color: rgb(59, 11, 59);
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+}
+.mainbody .container1 .container 
+{
+    width: 70%;
+    height: 180px;
+    /* background-color: aqua; */
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.mainbody .container1 p
+{
+    margin: 10px;
+    font-size: 40px;
+    color: darkgoldenrod;
+}
+.mainbody .container1 .container .to_choose
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-direction: row;
+    margin-top: 20px;
+}
+.mainbody .container1 .personalised
+{
+    list-style: none;
+    color: white;
+     font-family: Arial, Helvetica, sans-serif;
+     text-decoration: none;
+     margin-left: 20px; 
+}
+.mainbody .mainbox
+{
+    /* background-color: aqua; */
+    width: 30%;
+    height: 120px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mainbody .mainbox .box
+{
+   /* background-color: aqua; */
+    width: 30%;
+    height: 120px;
+    margin-right: 70px;
+}
+.mainbody .mainbox .box img
+{
+     width: 200px;
+    height: 25px;
+}
+.mainbody .mainbox .box button
+{
+    width: 200px;
+    height: 80px;
+    margin-right: 70px;
+    background-color: goldenrod;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+.mainbody .textcontent 
+{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mainbody .textcontent .text_content
+{
+    font-family: 'Lato', 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: indianred;
+    margin-top: 40px;
+    font-size: 25px;
+}
+.mainbody .steps
+{
+    width: 100%;
+    margin-right: 30px;
+    margin-left: 30px;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.mainbody .steps .steps_regard_1
+{
+    width: 100%;
+    margin: 10px;
+    height: 300px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.mainbody .steps .steps_regard_1 #signup
+{
+    height: 100px;
+    width: 100px;
+    background-image: url(./signin.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.mainbody .steps .steps_regard_1 a
+{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif ;
+    text-decoration: none;
+    color: rgb(106, 171, 245) ;
+}
+.mainbody .steps .steps_regard_1 p
+{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkgray;
+    text-align: center;
+}
+.mainbody .steps .steps_regard_2
+{
+    width: 100%;
+    margin: 10px;
+    height: 300px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.mainbody .steps .steps_regard_2 #connect
+{
+    height: 100px;
+    width: 100px;
+    background-image: url(./connect.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.mainbody .steps .steps_regard_2 a
+{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif ;
+    text-decoration: none;
+    color: rgb(106, 171, 245) ;
+}
+.mainbody .steps .steps_regard_2 p
+{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkgray;
+}
+.mainbody .steps .steps_regard_3
+{
+    width: 100%;
+    margin: 10px;
+    height: 300px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.mainbody .steps .steps_regard_3 #interact
+{
+    height: 100px;
+    width: 100px;
+    background-image: url(./interact.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.mainbody .steps .steps_regard_3 a
+{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif ;
+    text-decoration: none;
+    color: rgb(106, 171, 245) ;
+}
+.mainbody .steps .steps_regard_3 p
+{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkgray;
+}
+.testimonial_mainpage
+{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column ;
+}
+.testimonial_mainpage .suc_sto
+{
+    width: 70%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.testimonial_mainpage .suc_sto .story_content
+{
+    font-family: Arial, Helvetica, sans-serif;
+    color: indianred;
+    font-size: 40px;
+}
+.testimonial_mainpage .example
+{
+    width: 100%;
+    height: 490px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.testimonial_mainpage .example .sample
+{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    
+
+}
+.testimonial_mainpage .example .sample .sample_vis
+{
+    width: 100%;
+    height: 200px;
+    background-image: url(./dhanucute.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.testimonial_mainpage .example .sample .sample_con
+{
+    color: darkgray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.bar
+{
+    width: 100%;
+    height: 250px;
+    background-color: indianred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bar button
+{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    size: 200px;
+    border-radius: 10px;
+    background-color: indianred;
+}
+.end 
+{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.end .end_img
+{
+    width: 100px;
+    height: 100px;
+     background-size: 75px;
+    background-image: url(./favicon-32.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 25px;
+}
+.end .end_con
+{
+    width: 70%;
+    height: 200px;
+    color: darkgray;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.end .end_con h2
+{
+    margin: 20px;
+    color: indianred;
+    text-align: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+
+
+    @media screen and (max-width: 1000px) and (min-width: 100px)
+    {
+    .backimage .nav .logo {
+        /* width: 50px;
+        height: 50px; */
+        width: 30%;
+        height: 38px;
+        margin: 0%;
+    }
+
+    .backimage .nav .help {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .backimage .det {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        font-size: 15px;
+        align-items: center;
+        justify-content: center;
+        margin-left: 20%;
+        margin-right: 20%;
+    }
+
+    .backimage .det select,
+    .backimage .det button {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .backimage .det span {
+        margin-top: 10px;
+        text-align: center;
+    }
+.mainbody 
+{
+    width: 100%;
+    height: auto;
+    background-color: rgb(240, 234, 234);
+    padding-top: 5px;   
+}
+.mainbody .container1
+{
+    width: 70%;
+    height: auto;
+    margin-left: 200px;
+    margin-top: 100px;
+    background-color: rgb(59, 11, 59);
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap; 
+}
+.mainbody .container1 .container 
+{
+    width: auto;
+    height: auto;
+    /* background-color: aqua; */
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.mainbody .container1 p
+{
+    margin: 10px;
+    font-size: 40px;
+    color: darkgoldenrod;
+    flex-wrap: wrap;
+}
+.mainbody .container1 .container .to_choose
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-direction: row;
+    margin-top: 20px;
+}
+.mainbody .container1 .personalised
+{
+    list-style: none;
+    color: white;
+     font-family: Arial, Helvetica, sans-serif;
+     text-decoration: none;
+     margin-left: 20px; 
+}
+.mainbody .steps
+{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.testimonial_mainpage
+{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column ;
+}
+.testimonial_mainpage .example
+{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+}
